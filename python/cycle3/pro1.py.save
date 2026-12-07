@@ -1,0 +1,8 @@
+n = int(input("how many name do you want to enter: "))
+names = []
+for i in range(n):
+	name = input(f"enter name {i+1}")
+	names.append(name)
+count = 0
+for name in names:
+	count += name.lower().count('')
